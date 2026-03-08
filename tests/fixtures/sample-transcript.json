@@ -1,0 +1,93 @@
+{
+  "sessionId": "interview_001",
+  "date": "2024-12-10",
+  "duration": 45,
+  "exchanges": [
+    {
+      "timestamp": 0,
+      "speaker": "interviewer",
+      "text": "Thanks for joining us today, Adam. Let's start with your recent work at EDF. Can you tell me about the grid optimization project?"
+    },
+    {
+      "timestamp": 15,
+      "speaker": "candidate",
+      "text": "Sure! At EDF R&D, I worked on optimizing power grid operations using AI. The main challenge was balancing supply and demand in real-time while accounting for renewable energy sources that are inherently unpredictable. I developed heuristic algorithms that reduced computation time by 35% compared to traditional optimization methods."
+    },
+    {
+      "timestamp": 60,
+      "speaker": "interviewer",
+      "text": "That's impressive. What specific techniques did you use to achieve that 35% reduction?"
+    },
+    {
+      "timestamp": 75,
+      "speaker": "candidate",
+      "text": "I used a combination of greedy algorithms with local search refinements. The key insight was that we didn't need the globally optimal solution—we needed a good-enough solution very quickly. So I identified which constraints were most critical and solved those first, then iteratively improved the solution."
+    },
+    {
+      "timestamp": 110,
+      "speaker": "interviewer",
+      "text": "Interesting approach. Let's shift to your product management role at Sobrus. You mentioned serving 7,000 pharmacies. How did you approach building ML systems at that scale?"
+    },
+    {
+      "timestamp": 125,
+      "speaker": "candidate",
+      "text": "At Sobrus, the biggest challenge was deployment heterogeneity. Each pharmacy had different email volumes, different workflows, and different software setups. I had to build a system that was robust enough to handle all that variation. We used a microservices architecture with containerized ML models, which made it easier to deploy and update models independently."
+    },
+    {
+      "timestamp": 170,
+      "speaker": "interviewer",
+      "text": "Good. What about monitoring? How did you ensure the models were performing well across all those deployments?"
+    },
+    {
+      "timestamp": 182,
+      "speaker": "candidate",
+      "text": "We implemented centralized logging and monitoring. Each deployment sent performance metrics back to our dashboard—things like prediction accuracy, latency, error rates. We also had automated alerts for anomalies. If a pharmacy's metrics dropped significantly, we'd investigate."
+    },
+    {
+      "timestamp": 215,
+      "speaker": "interviewer",
+      "text": "Great. Now I'd like to ask about your blockchain work at Lakhraim. You mentioned handling $2M in transactions. Can you walk me through your security approach?"
+    },
+    {
+      "timestamp": 230,
+      "speaker": "candidate",
+      "text": "Security was paramount. I followed best practices like checks-effects-interactions pattern to prevent reentrancy attacks, used SafeMath to avoid overflows, and implemented comprehensive access controls. We also conducted multiple internal audits before the external audit by Trail of Bits."
+    },
+    {
+      "timestamp": 265,
+      "speaker": "interviewer",
+      "text": "You've worked in several different domains—blockchain, AI research, product management. How do you decide what to work on next?"
+    },
+    {
+      "timestamp": 278,
+      "speaker": "candidate",
+      "text": "I look for problems that are technically challenging and have real-world impact. I'm drawn to projects where I can apply AI to solve practical problems, like the grid optimization at EDF or the pharmacy workflows at Sobrus. I also value learning environments—working with experienced teams who can teach me."
+    },
+    {
+      "timestamp": 315,
+      "speaker": "interviewer",
+      "text": "That makes sense. Let me ask about your current project, InboxAI. You're using Claude's API. What made you choose Claude over other LLMs?"
+    },
+    {
+      "timestamp": 328,
+      "speaker": "candidate",
+      "text": "I evaluated several options—GPT-4, Claude, and open-source models. Claude stood out for its instruction-following ability and safety features. For an email assistant, you need precise control over the output format and tone, and Claude excels at that. The context window is also generous, which helps with email threads."
+    }
+  ],
+  "metadata": {
+    "topicsCovered": [
+      "EDF grid optimization",
+      "Sobrus ML deployment",
+      "Blockchain security",
+      "Career motivations",
+      "InboxAI project",
+      "LLM selection"
+    ],
+    "interviewerNotes": "Strong technical depth, good communication. Slight hesitation on monitoring details—might want to probe system design more deeply.",
+    "candidatePerformance": {
+      "technical": 8,
+      "communication": 7,
+      "problemSolving": 9
+    }
+  }
+}

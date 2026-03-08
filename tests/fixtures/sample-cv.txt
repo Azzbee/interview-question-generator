@@ -1,0 +1,106 @@
+Adam Benkhaled
+Email: adam.benkhaled@example.com
+Phone: +33 6 12 34 56 78
+Location: Paris, France
+LinkedIn: linkedin.com/in/adambenkhaled
+GitHub: github.com/adambenkhaled
+
+PROFESSIONAL SUMMARY
+Ambitious AI and Product leader bridging cutting-edge research with business strategy. Currently pursuing a double degree in AI/Data Analytics (CentraleSupélec) and Management Sciences (ESSEC). Proven track record of shipping ML systems at scale, from serving 7,000+ pharmacies to optimizing national energy grids. Passionate about leveraging AI to solve complex real-world problems with measurable impact.
+
+EDUCATION
+
+CentraleSupélec & ESSEC Business School
+Double Degree: AI, Data Analytics & Management Sciences (AIDAMS)
+Expected Graduation: June 2026
+GPA: 3.8/4.0
+Relevant Coursework: Machine Learning, Deep Learning, Optimization, Data Structures, Algorithms, Strategic Management, Product Development
+
+Lycée Louis-le-Grand
+Baccalauréat S (Mathematics & Physics), Mention Très Bien
+Graduated: June 2023
+
+PROFESSIONAL EXPERIENCE
+
+EDF R&D - AI Research Intern
+Paris, France | June 2024 - August 2024 (3 months)
+
+Developed AI-powered optimization algorithms for national power grid management
+- Built novel heuristic algorithms reducing computation time by 35% for real-time grid balancing
+- Implemented reinforcement learning models to predict demand patterns with 92% accuracy
+- Collaborated with senior researchers on mathematical modeling for renewable energy integration
+- Technologies: Python, TensorFlow, Gurobi, CPLEX, NumPy, Pandas
+
+Key Achievement: Presented research findings to EDF executive committee, influencing Q4 2024 roadmap
+
+Sobrus - Junior Product Manager (AI/ML Systems)
+Paris, France | September 2023 - May 2024 (9 months)
+
+Led product development for ML-powered pharmacy workflow automation serving 7,000+ pharmacies
+- Shipped email intelligence system processing 500K+ emails/month, reducing manual triage by 60%
+- Designed and implemented inventory prediction models, cutting stockouts by 28%
+- Managed product roadmap balancing technical feasibility with business objectives
+- Conducted user research with 50+ pharmacists to validate feature priorities
+- Technologies: Python, PostgreSQL, React, TypeScript, scikit-learn, Docker
+
+Key Achievements:
+- Increased user engagement by 45% through data-driven feature optimization
+- Reduced customer support tickets by 30% via intelligent automation
+- Managed $200K product budget and cross-functional team of 6 engineers
+
+Lakhraim - Blockchain Developer (Freelance)
+Remote | January 2023 - August 2023 (8 months)
+
+Developed smart contracts and dApps for decentralized finance (DeFi) platform
+- Implemented Solidity smart contracts handling $2M+ in transactions with zero security incidents
+- Built React-based frontend for token staking and liquidity pools
+- Conducted security audits and gas optimization, reducing transaction costs by 40%
+- Technologies: Solidity, Ethereum, Hardhat, Web3.js, React, TypeScript
+
+Key Achievement: Successfully passed external security audit by Trail of Bits
+
+PROJECTS
+
+InboxAI - AI Email Assistant (Personal Project)
+October 2024 - Present
+- Building SaaS product using Claude API to intelligently categorize and respond to emails
+- Implemented RAG (Retrieval-Augmented Generation) for context-aware email responses
+- Tech Stack: Next.js, TypeScript, Supabase, Claude API, Pinecone, Tailwind CSS
+- Status: 200+ beta users, 4.5/5 satisfaction rating
+- Link: inboxai.co
+
+Smart City Traffic Optimization
+Academic Project (CentraleSupélec) | March 2024 - June 2024
+- Designed reinforcement learning system to optimize traffic light timing
+- Reduced average commute time by 18% in simulation using real Paris traffic data
+- Technologies: Python, PyTorch, SUMO (traffic simulator), OpenAI Gym
+- Presented at CentraleSupélec Research Symposium
+
+TECHNICAL SKILLS
+
+Programming Languages: Python, JavaScript/TypeScript, Solidity, SQL, Java, C++
+ML/AI Frameworks: TensorFlow, PyTorch, scikit-learn, Hugging Face Transformers
+Web Development: React, Next.js, Node.js, Express, FastAPI
+Databases: PostgreSQL, MongoDB, Redis, Supabase, Pinecone
+Cloud & DevOps: AWS (EC2, S3, Lambda), Docker, Git, CI/CD
+Tools: Jupyter, VS Code, Figma, Linear, Notion
+
+LANGUAGES
+French (Native)
+English (Fluent - TOEFL 115/120)
+Arabic (Fluent)
+Mandarin Chinese (Intermediate - HSK 4)
+
+CERTIFICATIONS & AWARDS
+- AWS Certified Solutions Architect - Associate (2024)
+- Google Cloud Professional ML Engineer (2024)
+- 1st Place, CentraleSupélec Hackathon 2024 (AI for Healthcare)
+- Top 50, International Mathematics Olympiad (IMO) 2023
+
+PUBLICATIONS
+"Heuristic Approaches to Real-Time Grid Optimization Under Uncertainty"
+Co-author with EDF Research Team
+Submitted to European Energy Conference 2025
+
+INTERESTS
+Competitive programming (Codeforces Expert), Chess (FIDE 1850), Trail running, Philosophy
